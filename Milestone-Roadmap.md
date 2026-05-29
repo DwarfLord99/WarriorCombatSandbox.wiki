@@ -46,6 +46,8 @@ A structured milestone plan for building a complete modular combat system.
 - Cooldown display  
 - Rage cost indicators  
 - Ability swapping UI  
+- Error popups
+- Enemy health bars
 
 ---
 
