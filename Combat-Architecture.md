@@ -4,6 +4,22 @@
 High‑level breakdown of how combat flows through the system.
 
 ---
+```mermaid
+flowchart TD
+    A[Player Input] --> B[CombatComponent]
+    B --> C[Read Ability Data]
+    C --> D[Play Attack Montage]
+    D --> E[AnimNotifyState Begins]
+    E --> F[Weapon Sweep Trace]
+    F --> G{Hit Actor?}
+    G -->|Yes| H[Apply Damage via IDamageable]
+    H --> I[HealthComponent Reduces HP]
+    G -->|No| J[Continue Swing]
+    I --> K{HP <= 0?}
+    K -->|Yes| L[Death Event]
+    K -->|No| M[Return to Idle]
+```
+---
 
 ## Components
 
