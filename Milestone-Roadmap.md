@@ -14,6 +14,8 @@ A structured milestone plan for building a complete modular combat system.
 - AbilityData integration  
 - CombatComponent foundation  
 
+[![Gameplay Demo](https://img.youtube.com/vi/VIDEO_ID/0.jpg)](https://youtu.be/_yFScCF_Vas)
+
 ---
 
 ## Milestone 2 — Ability Input System (Completed)
