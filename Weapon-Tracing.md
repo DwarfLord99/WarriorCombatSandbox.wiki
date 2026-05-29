@@ -13,6 +13,22 @@ Weapon‑based melee hit detection using continuous sweep traces.
 
 ---
 
+## Weapon Trace Flow
+```mermaid
+sequenceDiagram
+    AnimNotifyState->>CombatComponent: StartTrace
+    loop Trace Window
+        CombatComponent->>WeaponActor: PerformTrace
+        WeaponActor-->>CombatComponent: Hit?
+        alt Hit
+            CombatComponent->>HealthComponent: ApplyDamage
+        end
+    end
+    AnimNotifyState->>CombatComponent: EndTrace
+```
+
+---
+
 ## Debugging Notes
 ### Issue: Socket transforms incorrect  
 Cause: Weapon skeletal mesh had no skin weights  
