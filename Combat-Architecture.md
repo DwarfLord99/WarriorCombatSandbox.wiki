@@ -40,7 +40,6 @@ High‑level breakdown of how combat flows through the system.
 ---
 
 ## Future Expansion
-- Combo system  
 - Hitstop  
 - Damage types  
 - Per‑weapon hitboxes  
