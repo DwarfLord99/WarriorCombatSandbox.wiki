@@ -1,131 +1,84 @@
-# 🧭 One‑Page Milestone Sheet  
-### Blizzard‑Style Warrior Combat Sandbox (Unreal Engine)
+# Project Roadmap
+
+A structured milestone plan for building a complete modular combat system.
 
 ---
 
-## 🎯 Project Goal
+## Milestone 1 — Core Combat Loop (Completed)
 
-Build a Blizzard‑style combat sandbox demonstrating:
-- Ability‑based combat
-- Rage economy
-- Readability, balance, and scalability
-- Gameplay systems using Unreal (C++ + Blueprints)
-
-### Definition of Success
-A reviewer can play for **10–15 minutes** and clearly understand:
-- The warrior’s role  
-- Ability decision‑making  
-- Combat pacing  
-- System extensibility  
+- Basic attack  
+- Heavy attack  
+- Rage system  
+- Hit detection + damage  
+- Animation notifies  
+- AbilityData integration  
+- CombatComponent foundation  
 
 ---
 
-# PHASE 1 — Core Combat Loop
+## Milestone 2 — Ability Input System (Completed)
 
-## Milestone 1: Playable Combat Shell
-
-### Exit Criteria
-- Player can:
-  - Move, rotate, jump  
-  - Use Core Strike  
-  - Use Heavy Smash  
-- Rage:
-  - Generates on hit  
-  - Spends on abilities  
-  - Visible via UI or debug  
-- Enemy:
-  - Has health  
-  - Takes damage  
-  - Dies  
-- Basic combat feedback exists
-
-### Stretch Goals
-- Data‑driven damage values  
-- Hit reactions  
-- Temporary combat log  
-- Simple VFX  
+- EAbilityInput enum  
+- AbilityMap  
+- DoAttack(InputType)  
+- Clean input routing  
+- Scalable ability architecture  
 
 ---
 
-# PHASE 2 — Full Warrior Kit
+## Milestone 3 — Ability Expansion (In Progress)
 
-## Milestone 2: All Active Abilities Online
-
-### Exit Criteria
-- Five active abilities implemented:
-  - Core Strike  
-  - Heavy Smash  
-  - Pommel Strike (Interrupt)  
-  - Iron Skin (Defensive Cooldown)  
-  - Ultimate Slam  
-- Each ability includes:
-  - Cooldown  
-  - Rage cost/generation  
-  - Clear feedback  
-- Interrupt has success/failure states
-
-### Stretch Goals
-- Tooltips  
-- Improved cooldown UI  
-- Input buffering polish  
+- Add Skill1, Skill2, Ultimate  
+- Create AbilityData assets  
+- Add montages + notifies  
+- Add trace settings per ability  
+- Add rage/cooldown settings  
 
 ---
 
-# PHASE 3 — Passives & Progression
+## Milestone 4 — Ability Bar UI
 
-## Milestone 3: Class Identity Locked
-
-### Exit Criteria
-- Passive system implemented  
-- Passives active:
-  - Weapon Mastery  
-  - Endurance  
-  - Warrior‑Soul  
-- Passives apply systemically and can be toggled
-
-### Stretch Goals
-- Unlock order UI  
-- Passive indicators  
-- Description polish  
+- UI slots for abilities  
+- Cooldown display  
+- Rage cost indicators  
+- Ability swapping UI  
 
 ---
 
-# PHASE 4 — Encounter Proof
+## Milestone 5 — Combo System
 
-## Milestone 4: Dungeon Boss Experience
-
-### Exit Criteria
-- One boss encounter with:
-  - Telegraphs  
-  - Interruptible cast  
-  - Damage spike requiring Iron Skin  
-  - Conditional logic (phase or behavior change)  
-- Encounter rewards:
-  - Rage management  
-  - Defensive planning  
-  - Ultimate timing  
-
-### Stretch Goals
-- Difficulty modifiers  
-- Additional phase  
-- Improved fail messaging  
+- Combo chains  
+- Branching combos  
+- Input buffering  
+- Cancel windows  
+- Combo state machine  
 
 ---
 
-# PHASE 5 — Portfolio Polish
+## Milestone 6 — Enemy Combat AI
 
-## Milestone 5: Presentation & Tooling
+- Enemy attack abilities  
+- Enemy hit reactions  
+- Enemy stagger/poise  
+- Behavior Tree integration  
 
-### Exit Criteria
-- Debug UI for:
-  - Rage  
-  - Cooldowns  
-  - Buffs/debuffs  
-- Stable playable build  
-- Clear onboarding  
-- 10–15 minute loop  
+---
 
-### Stretch Goals
-- Gameplay recording  
-- Architecture diagram  
-- Short written breakdown  
+## Milestone 7 — Advanced Combat Features
+
+- Directional attacks  
+- Air attacks  
+- Dash attacks  
+- Perfect dodge / parry  
+- Status effects  
+
+---
+
+## Long‑Term Vision
+
+A fully modular, data‑driven combat framework suitable for:
+
+- Action RPGs  
+- Character‑action games  
+- Souls‑likes  
+- Hack‑and‑slash prototypes  
