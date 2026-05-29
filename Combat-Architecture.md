@@ -78,8 +78,6 @@ If a target is hit:
 
 ## Hit Detection
 
-## Hit Detection
-
 Hit detection is animation‑driven:
 
 - Notifies placed in montages define active frames  
