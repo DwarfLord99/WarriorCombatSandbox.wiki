@@ -6,18 +6,16 @@ High‑level breakdown of how combat flows through the system.
 ---
 ```mermaid
 flowchart TD
-    A[Player Input] --> B[CombatComponent]
-    B --> C[Read Ability Data]
-    C --> D[Play Attack Montage]
-    D --> E[NotifyState Active]
-    E --> F[Weapon Sweep Trace]
-    F --> G{Hit?}
-    G -->|Yes| H[Apply Damage]
-    G -->|No| I[Continue Swing]
-    H --> J[HealthComponent Updates]
-    J --> K{HP <= 0}
-    K -->|Yes| L[Death Event]
-    K -->|No| M[Return to Idle]
+    A[Input] --> B[CombatComponent]
+    B --> C[Ability Data]
+    C --> D[Attack Montage]
+    D --> E[Trace Window]
+    E --> F{Hit?}
+    F -->|Yes| G[Apply Damage]
+    F -->|No| H[Continue]
+    G --> I{Dead?}
+    I -->|Yes| J[Death]
+    I -->|No| K[Idle]
 ```
 ---
 
