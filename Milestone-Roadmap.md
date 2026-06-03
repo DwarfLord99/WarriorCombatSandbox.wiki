@@ -54,17 +54,7 @@ A structured milestone plan for building a complete modular combat system.
 
 ---
 
-## Milestone 5 — Combo System
-
-- Combo chains  
-- Branching combos  
-- Input buffering  
-- Cancel windows  
-- Combo state machine  
-
----
-
-## Milestone 6 — Enemy Combat AI
+## Milestone 5 — Enemy Combat AI
 
 - Enemy attack abilities  
 - Enemy hit reactions  
@@ -73,7 +63,7 @@ A structured milestone plan for building a complete modular combat system.
 
 ---
 
-## Milestone 7 — Advanced Combat Features
+## Milestone 6 — Advanced Combat Features
 
 - Directional attacks  
 - Air attacks  
