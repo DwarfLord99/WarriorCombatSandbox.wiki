@@ -44,9 +44,8 @@ A structured milestone plan for building a complete modular combat system.
 
 - UI slots for abilities  
 - Cooldown display  
-- Rage cost indicators  
-- Ability swapping UI  
-- Error popups
+- Rage cost indicators
+- Error popups (Debug logs)
 - Enemy health bars
 
 ---
@@ -76,7 +75,8 @@ A structured milestone plan for building a complete modular combat system.
 - Air attacks  
 - Dash attacks  
 - Perfect dodge / parry  
-- Status effects  
+- Status effects
+- UI Message Pop-ups  
 
 ---
 
