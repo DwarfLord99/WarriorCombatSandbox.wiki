@@ -30,7 +30,7 @@ A structured milestone plan for building a complete modular combat system.
 
 ---
 
-## Milestone 3 — Ability Expansion (In Progress)
+## Milestone 3 — Ability Expansion (Completed)
 
 [![Gameplay Demo](https://img.youtube.com/vi/_yFScCF_Vas/0.jpg)](https://youtu.be/ta-0sR7Ue_E)
 
@@ -42,7 +42,7 @@ A structured milestone plan for building a complete modular combat system.
 
 ---
 
-## Milestone 4 — Ability Bar UI
+## Milestone 4 — Ability Bar UI (Completed)
 
 [![Gameplay Demo](https://img.youtube.com/vi/_yFScCF_Vas/0.jpg)](https://youtu.be/ta-0sR7Ue_E)
 
