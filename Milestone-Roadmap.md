@@ -32,6 +32,8 @@ A structured milestone plan for building a complete modular combat system.
 
 ## Milestone 3 — Ability Expansion (In Progress)
 
+[![Gameplay Demo](https://img.youtube.com/vi/_yFScCF_Vas/0.jpg)](https://youtu.be/ta-0sR7Ue_E)
+
 - Add Skill1, Skill2, Ultimate  
 - Create AbilityData assets  
 - Add montages + notifies  
@@ -41,6 +43,8 @@ A structured milestone plan for building a complete modular combat system.
 ---
 
 ## Milestone 4 — Ability Bar UI
+
+[![Gameplay Demo](https://img.youtube.com/vi/_yFScCF_Vas/0.jpg)](https://youtu.be/ta-0sR7Ue_E)
 
 - UI slots for abilities  
 - Cooldown display  
