@@ -14,10 +14,11 @@ This project focuses on:
 ## 📅 Development Roadmap
 The project follows a multi‑phase milestone plan:
 - **Phase 1:** Core Combat Loop  
-- **Phase 2:** Full Warrior Kit  
-- **Phase 3:** Passives & Progression  
-- **Phase 4:** Boss Encounter  
-- **Phase 5:** Portfolio Polish  
+- **Phase 2:** Ability Input System  
+- **Phase 3:** Ability Expansion  
+- **Phase 4:** Ability Bar UI  
+- **Phase 5:** Enemy Combat AI
+- **Phase 6:** Advanced Combat Features  
 
 👉 See the full roadmap here:  
 **[Milestone Roadmap](./Milestone-Roadmap)**
