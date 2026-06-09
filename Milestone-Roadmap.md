@@ -65,10 +65,7 @@ A structured milestone plan for building a complete modular combat system.
 
 ## Milestone 6 — Advanced Combat Features
 
-- Directional attacks  
-- Air attacks  
-- Dash attacks  
-- Perfect dodge / parry  
+- Dodge system
 - Status effects
 - UI Message Pop-ups  
 
