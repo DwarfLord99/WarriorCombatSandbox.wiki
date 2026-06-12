@@ -54,12 +54,58 @@ A structured milestone plan for building a complete modular combat system.
 
 ---
 
-## Milestone 5 — Enemy Combat AI
+## Milestone 5 — Enemy Combat AI (Completed)
+Goal: Implement a complete enemy combat loop including detection, pursuit, combat behavior, reactions, and reset logic.
 
-- Enemy attack abilities  
-- Enemy hit reactions  
-- Enemy stagger/poise  
-- Behavior Tree integration  
+✔ Detection & Awareness
+LOS‑based vision system with tuned peripheral angle
+
+Touch‑based aggro radius for close‑proximity detection
+
+Smooth perception loss with delayed LOS clearing
+
+Blackboard integration for HasLineOfSight and EnemyActor
+
+✔ Pursuit & Movement Behavior
+Chase speed vs combat speed transitions
+
+Natural disengage when LOS is lost or distance is too great
+
+Return‑to‑patrol behavior after disengage
+
+No “homing missile” behavior — clean state transitions
+
+✔ Combat Behavior
+Ability selection (basic, heavy, cast)
+
+Cast bar integration
+
+Interruptible abilities
+
+Attack execution via Behavior Tree tasks
+
+✔ Hit Reactions & Poise
+Light and heavy hit reactions
+
+Stagger/poise system
+
+Interrupt logic tied to poise thresholds
+
+✔ Behavior Tree Integration
+Engagement branch (rotate → pursue → attack)
+
+Patrol branch (random patrol → move → wait)
+
+LOS decorator controlling branch selection
+
+UpdateCombatState service managing combat/chase state
+
+✔ Additional Improvements
+Vision cone debug visualization
+
+Cleaned up movement logic (no redundant speed setting)
+
+Modular, extensible AI architecture
 
 ---
 
