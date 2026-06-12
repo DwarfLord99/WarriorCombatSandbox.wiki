@@ -55,6 +55,9 @@ A structured milestone plan for building a complete modular combat system.
 ---
 
 ## Milestone 5 — Enemy Combat AI (Completed)
+
+[![Gameplay Demo](https://img.youtube.com/vi/_yFScCF_Vas/0.jpg)](https://youtu.be/Dxjrs5s-cc0)
+
 Goal: Implement a complete enemy combat loop including detection, pursuit, combat behavior, reactions, and reset logic.
 
 ✔ Detection & Awareness
