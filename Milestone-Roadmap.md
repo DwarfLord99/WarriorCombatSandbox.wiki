@@ -112,7 +112,9 @@ Modular, extensible AI architecture
 
 ---
 
-## Milestone 6 — Player Death & Respawn
+## Milestone 6 — Player Death & Respawn (complete)
+
+[![Gameplay Demo](https://img.youtube.com/vi/_yFScCF_Vas/0.jpg)](https://youtu.be/Y8pnRcZjT0E)
 
 - Simple death animation
 - Disable input
