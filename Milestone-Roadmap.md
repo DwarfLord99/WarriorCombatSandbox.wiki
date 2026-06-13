@@ -112,11 +112,47 @@ Modular, extensible AI architecture
 
 ---
 
-## Milestone 6 — Advanced Combat Features
+## Milestone 6 — Player Death & Respawn
+
+- Simple death animation
+- Disable input
+- Fade out
+- Respawn at checkpoint
+- Reset enemy states
+
+---
+
+## Milestone 7 — Level Blockout
+
+- New map
+- Room layout
+- Enemy placement
+- Flow testing
+
+---
+
+## Milestone 8 — Player & Enemy Model Integration
+
+- Replace mannequins
+- Retarget animations
+- Update animation blueprints
+
+---
+
+## Milestone 9 — Menus & UI
+
+- Main menu
+- Pause menu
+- Death screen
+- HUD polish
+
+---
+
+## Future Features
 
 - Dodge system
 - Status effects
-- UI Message Pop-ups  
+- UI Message Pop-ups
 
 ---
 
